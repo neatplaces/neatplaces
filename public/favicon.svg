@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="6" fill="#0f766e"/>
+  <!-- Map pin -->
+  <path d="M16 5C11.582 5 8 8.582 8 13c0 6.627 8 14 8 14s8-7.373 8-14c0-4.418-3.582-8-8-8z"
+        fill="white" opacity="0.92"/>
+  <circle cx="16" cy="13" r="3" fill="#0f766e"/>
+</svg>

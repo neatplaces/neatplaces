@@ -1,0 +1,58 @@
+{
+  "name": "Seven Bridges",
+  "status": "visited",
+  "coordinates": {
+    "lat": 44.813925,
+    "lng": -85.222194
+  },
+  "state": "Michigan",
+  "county": "Kalkaska",
+  "country": "USA",
+  "description": "Once slated for subdivision, this amazing place is now a jewel for all to enjoy. Known for its beautiful, rustic bridges, this enchanting property has more than a mile of frontage on the Rapid River. A trail and boardwalk wander through cedar trees and over bridges spanning the Rapid River, which is braided into several channels here. The remains of a sawmill built in 1882 can still be seen when crossing the first three bridges. Despite its name, only four bridges exist today.",
+  "area_acres": 314,
+  "tags": {
+    "terrain": [
+      "floodplain-forest"
+    ],
+    "habitat": [
+      "forested-wetland"
+    ],
+    "soil": [],
+    "water_type": [
+      "clearwater",
+      "whitewater"
+    ],
+    "topography": [
+      "riverine"
+    ],
+    "activities": [
+      "hiking",
+      "birding",
+      "photography",
+      "videography",
+      "fishing",
+      "frogging",
+      "hunting",
+      "herping"
+    ],
+    "vegetation": [
+      "Jack-in-the-Pulpit",
+      "Trillium"
+    ],
+    "custom": []
+  },
+  "difficulty": "easy",
+  "best_season": [
+    "spring",
+    "summer"
+  ],
+  "ratings": {
+    "novelty": 5,
+    "accessibility": 5,
+    "habitat": 5
+  },
+  "photos": [],
+  "submitted_date": "2026-05-24",
+  "last_updated": "2026-05-24",
+  "verified": false
+}
